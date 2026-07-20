@@ -1,0 +1,14 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse / IDE metadata
+.classpath
+.project
+.settings/
+.vscode/
+.idea/
+*.iml
+
+# Compiled files & logs
+*.class
+*.log
